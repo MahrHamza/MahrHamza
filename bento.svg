@@ -29,7 +29,7 @@
 <text x="652" y="38" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#86efac">Status</text>
 <circle cx="657" cy="68" r="5" fill="#4ade80"/><circle cx="657" cy="68" r="5" fill="none" stroke="#4ade80"><animate attributeName="r" values="5;14" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="674" y="73" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#dcfce7">Open to work</text>
-<text x="652" y="104" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#86efac">Your City, Country</text>
+<text x="652" y="104" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#86efac">Layyah, Pakistan</text>
 <rect x="420" y="142" width="198" height="130" rx="16" fill="#3b0a2a" stroke="#be185d" stroke-width="1"/>
 <text x="442" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#f9a8d4">Experience</text>
 <text x="442" y="236" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="38" font-weight="600" fill="#ffffff">3 yrs</text>
@@ -57,7 +57,7 @@
 <rect x="0" y="426" width="830" height="110" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1"/>
 <text x="28" y="458" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#8b949e">Currently</text>
 <text x="28" y="492" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#e6edf3">Learning AI agents and system design</text>
-<text x="28" y="518" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Building: Your Project Name</text>
+<text x="28" y="518" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Building: Student Complaint Management System</text>
 <rect x="520" y="460" width="10" height="56" rx="3" fill="#818cf8" transform="translate(0,0)"><animate attributeName="height" values="14;56;24;48;14" dur="1.4s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="y" values="502;460;492;468;502" dur="1.4s" begin="0.0s" repeatCount="indefinite"/></rect>
 <rect x="537" y="460" width="10" height="56" rx="3" fill="#a78bfa" transform="translate(0,0)"><animate attributeName="height" values="14;56;24;48;14" dur="1.7s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="y" values="502;460;492;468;502" dur="1.7s" begin="0.1s" repeatCount="indefinite"/></rect>
 <rect x="554" y="460" width="10" height="56" rx="3" fill="#f472b6" transform="translate(0,0)"><animate attributeName="height" values="14;56;24;48;14" dur="2.0s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="y" values="502;460;492;468;502" dur="2.0s" begin="0.2s" repeatCount="indefinite"/></rect>
