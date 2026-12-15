@@ -6,7 +6,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=MahrHamza&label=Profile%20Views&color=6366f1&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/MahrHamza?label=Followers&style=for-the-badge&color=be185d&logo=github" />
-<img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=Stars&style=for-the-badge&color=c2410c" />
+<img src="https://img.shields.io/github/stars/MahrHamza?label=Stars&style=for-the-badge&color=c2410c" />
 
 </div>
 
@@ -42,7 +42,7 @@
 ## Contribution Snake
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/MahrHamza/MahrHamza/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </div>
 
 <br/>
