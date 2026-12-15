@@ -34,7 +34,7 @@
 ## Activity Graph
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MahrHamza&bg_color=0d1117&color=a78bfa&line=6366f1&point=ffffff&area=true&area_color=6366f1&hide_border=true" width="100%" />
+<img src="https://ghchart.rshah.org/6366f1/MahrHamza" width="100%" alt="Contribution chart" />
 </div>
 
 <br/>
@@ -57,20 +57,12 @@
 
 <br/>
 
-## Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=MahrHamza&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" />
-</div>
-
-<br/>
-
 ## Let's Connect
 
 <div align="center">
 <a href="https://linkedin.com/in/hamza-fiaz-438b62376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://hamzaklasra.netlify.app"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="hamzaklasra85@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:hamzaklasra85@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4338ca,100:1e1b4b&height=120&section=footer" width="100%"/>
